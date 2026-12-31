@@ -5,7 +5,6 @@ Minecraft 服务端开发者。写 Paper / Purpur 插件，也给 [Calcite](http
 ## 站点
 
 - [mcfhm.cn](https://mcfhm.cn) — 个人站
-- [mc.mcfhm.cn](https://mc.mcfhm.cn) — 繁花梦，Minecraft 生存服
 - [calcitemc.com](https://calcitemc.com) — Calcite，用 Calx 写的 Minecraft 服务端
 - [Calcite 插件作者页](https://calcitemc.com/plugins/creators/github/242694407) — 我在插件商店发布的插件
 - [X · @Xiaoovo08](https://x.com/Xiaoovo08)
